@@ -18,6 +18,16 @@ const data = [
         "requirements": "Mi-ombre. Sol toujours frais/humide.",
         "maintenance": "Couper les fleurs pour garder l'arôme.",
         "alert": "Tiges sèches = Manque d'eau immédiat."
+    },
+    {
+        "id": "bougainvillea_cheat_sheet",
+        "image": "bougainvillier.jpg",
+        "name": "Bougainvillier",
+        "tag": "Esthétique",
+        "golden_rule": "Stress hydrique nécessaire : laisser sécher pour fleurir.",
+        "requirements": "Soleil brûlant. Sol très drainant.",
+        "maintenance": "Hivernage hors gel (< -2°C). Réduire l'eau en hiver.",
+        "alert": "Perte de feuilles = Trop d'eau ou courant d'air froid."
     }
 ]
 
