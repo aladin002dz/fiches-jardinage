@@ -28,6 +28,16 @@ const data = [
         "requirements": "Soleil brûlant. Sol très drainant.",
         "maintenance": "Hivernage hors gel (< -2°C). Réduire l'eau en hiver.",
         "alert": "Perte de feuilles = Trop d'eau ou courant d'air froid."
+    },
+    {
+        "id": "basil_cheat_sheet",
+        "image": "basilic.png",
+        "name": "Basilic",
+        "tag": "Saveur",
+        "golden_rule": "Arroser au pied. Ne jamais mouiller les feuilles.",
+        "requirements": "Plein soleil. Sol drainé.",
+        "maintenance": "Pincer les fleurs pour favoriser le feuillage.",
+        "alert": "Feuilles noires = Mildiou ou froid."
     }
 ]
 
