@@ -38,6 +38,16 @@ const data = [
         "requirements": "Plein soleil. Sol drainé.",
         "maintenance": "Pincer les fleurs pour favoriser le feuillage.",
         "alert": "Feuilles noires = Mildiou ou froid."
+    },
+    {
+        "id": "lavender_cheat_sheet",
+        "image": "lavande.png",
+        "name": "Lavande",
+        "tag": "Parfum",
+        "golden_rule": "Sol pauvre et sec indispensable.",
+        "requirements": "Grand soleil. Sol calcaire et drainant.",
+        "maintenance": "Tailler en boule après la floraison.",
+        "alert": "Pourriture = Trop d'eau ou sol trop riche."
     }
 ]
 
